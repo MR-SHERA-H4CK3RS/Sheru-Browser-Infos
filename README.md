@@ -21,7 +21,7 @@ A consent-based browser information auditing tool built with Python.
 ## Installation
 
 ```bash
-git clone https://github.com/MR-SHERA-H4CK3RS/SheruBrowserChecker.git
+git clone https://github.com/MR-SHERA-H4CK3RS/Sheru-Browser-Infos.git
 cd SheruBrowserChecker
 pip install -r requirements.txt
 ```
